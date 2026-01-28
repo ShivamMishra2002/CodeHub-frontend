@@ -1,9 +1,9 @@
 import axios from "axios"
 
 const axiosClient = axios.create({
-  baseURL:'http://localhost:3000',
+  // baseURL:'http://localhost:3000',
 
-  // baseURL: 'https://codearena-backend-047h.onrender.com',
+  baseURL: 'https://codehub-backend-1.onrender.com',
 
   
   withCredentials: true,
